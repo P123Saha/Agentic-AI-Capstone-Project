@@ -1,0 +1,9 @@
+review_id,platform,rating,review_text,user_name,date,app_version
+R001,Google Play,1,App crashes when I tap Login. Using Pixel 7 Android 14.,Arjun,01-03-2026,3.0.1
+R002,App Store,2,Can't sync my tasks after the update. It keeps loading forever.,Meera,01-03-2026,3.0.1
+R003,Google Play,5,Amazing app! Very useful for managing my daily goals.,Ravi,28-02-2026,2.9.9
+R004,App Store,4,Please add Dark Mode and a weekly summary report feature.,Sara,01-03-2026,3.0.1
+R005,Google Play,1,BUY followers cheap!!! http://spam-link.xyz $$$$,SpamUser,01-03-2026,3.0.1
+R006,App Store,3,The app feels slow sometimes when opening the dashboard.,Nikhil,27-02-2026,2.8.0
+R007,Google Play,2,Data is not syncing between devices. iPhone 13 iOS 17.,Anita,01-03-2026,3.0.0
+R008,App Store,5,Love the new UI update. Clean and simple!,Vikram,01-03-2026,3.0.1

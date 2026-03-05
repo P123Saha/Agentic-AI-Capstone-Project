@@ -1,0 +1,7 @@
+email_id,subject,body,sender_email,timestamp,priority
+E001,Login Issue,"Hi team, after updating to 3.0.1 I cannot login. iPhone 14 iOS 17. Steps: open app -> login -> blank screen.",user1@gmail.com,01-03-2026 10:15,High
+E002,Feature Request: Calendar View,Can you add a calendar view for tasks? It would help plan weekly goals.,user2@gmail.com,01-03-2026 12:40,
+E003,App Crash Report,App crashes when I open Settings. Samsung S23 Android 14. Happens every time.,user3@gmail.com,28-02-2026 19:05,High
+E004,Thanks!,Just wanted to say I love the new update. Great job!,user4@gmail.com,01-03-2026 08:20,Low
+E005,Billing Complaint,I was charged twice this month. Please fix and refund.,user5@gmail.com,01-03-2026 09:10,Medium
+E006,Data Loss Problem,My tasks disappeared after reinstalling the app. Please help urgently.,user6@gmail.com,01-03-2026 14:25,High

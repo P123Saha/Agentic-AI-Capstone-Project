@@ -1,0 +1,15 @@
+source_id,source_type,final_category,final_priority,final_title
+R001,review,Bug,Critical,App Crashes on Login
+R002,review,Bug,High,Task Sync Issue After Update
+R003,review,Praise,Low,Positive Feedback on App
+R004,review,Feature Request,Medium,Feature Request: Dark Mode and Weekly Summary Report
+R005,review,Spam,High,Spam Review Detected: Buy Followers Cheap
+R006,review,Complaint,Medium,App Performance Issue
+R007,review,Bug,High,Data Sync Issue Between Devices
+R008,review,Praise,Low,Positive Feedback on UI Update
+E001,email,Bug,Critical,Login Issue after Update to 3.0.1
+E002,email,Feature Request,Medium,Feature Request: Add Calendar View for Tasks
+E003,email,Bug,Critical,App Crashes When Opening Settings
+E004,email,Praise,Low,User Appreciation for Update
+E005,email,Complaint,High,Billing Issue: Duplicate Charge
+E006,email,Bug,Critical,Urgent: Data Loss Issue After App Reinstallation

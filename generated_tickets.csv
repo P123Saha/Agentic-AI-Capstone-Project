@@ -1,0 +1,15 @@
+source_id,source_type,category,priority,title,details
+R001,review,Bug,Critical,App Crashes on Login,The app crashes when I tap the Login button. This issue occurs on a Pixel 7 device running Android 14.
+R002,review,Bug,High,Task Sync Issue After Update,Can't sync my tasks after the update. It keeps loading forever.
+R003,review,Praise,Low,Positive Feedback on App,Amazing app! Very useful for managing my daily goals.
+R004,review,Feature Request,Medium,Feature Request: Dark Mode and Weekly Summary Report,Please add Dark Mode and a weekly summary report feature.
+R005,review,Spam,High,Spam Review Detected: Buy Followers Cheap,BUY followers cheap!!! http://spam-link.xyz $$$$
+R006,review,Complaint,Medium,App Performance Issue,The app feels slow sometimes when opening the dashboard.
+R007,review,Bug,High,Data Sync Issue Between Devices,Data is not syncing between devices. iPhone 13 iOS 17.
+R008,review,Praise,Low,Positive Feedback on UI Update,Love the new UI update. Clean and simple!
+E001,email,Bug,Critical,Login Issue after Update to 3.0.1,"Hi team, after updating to 3.0.1 I cannot login. iPhone 14 iOS 17. Steps: open app -> login -> blank screen."
+E002,email,Feature Request,Medium,Feature Request: Add Calendar View for Tasks,Can you add a calendar view for tasks? It would help plan weekly goals.
+E003,email,Bug,Critical,App Crashes When Opening Settings,App crashes when I open Settings. Samsung S23 Android 14. Happens every time.
+E004,email,Praise,Low,User Appreciation for Update,Just wanted to say I love the new update. Great job!
+E005,email,Complaint,High,Billing Issue: Duplicate Charge,I was charged twice this month. Please fix and refund.
+E006,email,Bug,Critical,Urgent: Data Loss Issue After App Reinstallation,My tasks disappeared after reinstalling the app. Please help urgently.
